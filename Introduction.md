@@ -3,7 +3,7 @@ Welcome to the 2DFXShaderEditorNodes wiki!
 
 [Core Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
 
-[Properties Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Properties-Nodes)
+[Properties Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Properties-Node)
 
 [Operator Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
 
