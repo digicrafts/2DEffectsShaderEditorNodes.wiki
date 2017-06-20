@@ -1,6 +1,6 @@
 **Sprite Shader Node**
 
-![](/images/nodes/SpriteShaderNode.png)
+![](images/nodes/SpriteShaderNode.png)
 
 Core node for shader output. This is the node for shader settings.
 
