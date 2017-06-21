@@ -1,3 +1,5 @@
+![](images/logo.png)
+
 [Core Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
 
 [Properties Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Properties-Node)
