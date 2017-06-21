@@ -1,6 +1,5 @@
 # **Sprite Shader Node**
 
-***
 
 ![](images/nodes/SpriteShaderNode.png)
 
@@ -48,7 +47,7 @@ More information please visit [Unity Doc](https://docs.unity3d.com/Manual/SL-Sub
 |Blend Src|[Unity Doc](https://docs.unity3d.com/Manual/SL-Blend.html)|
 |Blend Dis|[Unity Doc](https://docs.unity3d.com/Manual/SL-Blend.html)|
 
-**Sampler 2D Node**
+# **Sampler 2D Node**
 
 ![](images/nodes/Sampler2DNode.png)
 
