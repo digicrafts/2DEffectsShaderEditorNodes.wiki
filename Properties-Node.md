@@ -15,7 +15,7 @@
 |Precision|Precision of the property.Support float,half and fixed.|
 |Max/Min|Max/Min value of the value. Set this if you want to have silder for setting the value.|
 
-**Int Node**
+# **Int Node**
 
 ![](images/nodes/properties/IntNode.png)
 
