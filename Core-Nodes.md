@@ -1,5 +1,7 @@
 **Sprite Shader Node**
 
+***
+
 ![](images/nodes/SpriteShaderNode.png)
 
 Core node for shader output. This is the node for shader settings.
@@ -24,6 +26,7 @@ Core node for shader output. This is the node for shader settings.
 |Custom Editor|Set the custom editor class name.|
 |Fallback|Set the fallback shader.|
 |Precision|Set the output precision of the shader.|
+
 **Sprite Properties**
 |Property|Description|
 |----|-----------|
