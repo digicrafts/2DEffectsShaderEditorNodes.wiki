@@ -4,7 +4,7 @@
 
 [Operator Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
 
-[Shader Variable Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
+[Shader Variable Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Shader-Variable-Node)
 
 [Color Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
 
