@@ -6,7 +6,7 @@
 
 [Shader Variable Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Shader-Variable-Node)
 
-[Color Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
+[Color Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Color-Effect-Node)
 
 [Distort Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
 
