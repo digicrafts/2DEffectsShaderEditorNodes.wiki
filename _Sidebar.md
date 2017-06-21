@@ -15,3 +15,11 @@
 [Procedural Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Procedural-Node)
 
 [Utilities Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Utilities-Node)
+
+****
+
+[Doc](https://github.com/digicrafts/2DEffectsShaderEditor/wiki)
+
+[Asset Store Link](http://u3d.as/QoP)
+
+[Website](http://www.digicrafts.com.hk)
