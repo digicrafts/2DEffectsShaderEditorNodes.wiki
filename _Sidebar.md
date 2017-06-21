@@ -1,4 +1,4 @@
-![](images/logo.png)
+![](https://github.com/digicrafts/2DEffectsShaderEditor/wiki/images/logo.png)
 
 [Basic Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Basic-Node)
 
