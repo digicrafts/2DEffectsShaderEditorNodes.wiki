@@ -1,13 +1,13 @@
-[Core Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
+[Basic Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Basic-Node)
 
 [Properties Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Properties-Node)
 
-[Operator Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
+[Operator Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Operator-Node)
 
 [Shader Variable Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Shader-Variable-Node)
 
 [Color Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Color-Effect-Node)
 
-[Distort Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
+[Distort Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Distort-Effect-Node)
 
 [Procedural Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Procedural-Node)
