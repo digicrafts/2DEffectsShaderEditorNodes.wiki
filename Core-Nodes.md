@@ -11,6 +11,7 @@ Core node for shader output. This is the node for shader settings.
 |RGBA|Set the output color for the shader.|
 
 **General Properties**
+
 |Property|Description|
 |----|-----------|
 |Shader Name|Set the name of the shader.|
@@ -28,13 +29,17 @@ Core node for shader output. This is the node for shader settings.
 |Precision|Set the output precision of the shader.|
 
 **Sprite Properties**
+
 |Property|Description|
 |----|-----------|
 |Multiple Sprite Mode|Enable this if you using multiple sprite for the texture.|
 |Pixel Snap Support|Enable pixel snap support.|
 |Unity UI Support|Enable this if you want to use the shader in Unity UI.|
+
 **Blend Mode Properties**
+
 More information please visit [Unity Doc](https://docs.unity3d.com/Manual/SL-SubShaderTags.html)
+
 |Property|Description|
 |----|-----------|
 |Render Type|RenderType tag categorizes shaders into several predefined groups, e.g. is is an opaque shader, or an alpha-tested shader etc. |
