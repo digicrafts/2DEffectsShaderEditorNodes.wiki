@@ -15,7 +15,7 @@ Repersent the _Time shader variable. Time since level load (t/20, t, t*2, t*3), 
 |----|-----------|
 |Scale|Set the ouptut scale. e.g. scale=2, output = _Time.x*scale.|
 
-#**SinTime Node**
+## **SinTime Node**
 
 ![](images/nodes/shadervariables/SinTimeNode.png)
 
@@ -32,7 +32,7 @@ Repersent the _SinTime shader variable. Sine of time: (t/8, t/4, t/2, t).
 |----|-----------|
 |Scale|Set the ouptut scale. e.g. scale=2, output = _SinTime.x*scale.|
 
-#**CosTime Node**
+## **CosTime Node**
 
 ![](images/nodes/shadervariables/CosTimeNode.png)
 
@@ -49,7 +49,7 @@ Repersent the _CosTime shader variable. Cosine of time: (t/8, t/4, t/2, t).
 |----|-----------|
 |Scale|Set the ouptut scale. e.g. scale=2, output = _CosTime.x*scale.|
 
-#**DeltaTime Node**
+## **DeltaTime Node**
 
 ![](images/nodes/shadervariables/DeltaTimeNode.png)
 
