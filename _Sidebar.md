@@ -8,6 +8,8 @@
 
 [Color Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Color-Effect-Node)
 
-[Distort Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Distort-Effect-Node)
+[Distort Effect Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Distort-Effect-Node)
 
-[Procedural Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Procedural-Node)
+[Procedural Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Procedural-Node)
+
+[Utilities Node](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Utilities-Node)
