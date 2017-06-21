@@ -10,4 +10,4 @@
 
 [Distort Effect Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
 
-[Procedural Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
+[Procedural Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Procedural-Node)
