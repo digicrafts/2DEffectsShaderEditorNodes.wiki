@@ -1,4 +1,4 @@
-Welcome to the 2DFXShaderEditorNodes wiki!
+![](https://github.com/digicrafts/2DEffectsShaderEditor/wiki/images/main.jpg)
 
 
 [Core Nodes](https://github.com/digicrafts/2DEffectsShaderEditorNodes/wiki/Core-Nodes)
