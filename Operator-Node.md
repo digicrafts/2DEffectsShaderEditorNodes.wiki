@@ -1,350 +1,252 @@
-## **2D Cellular Noise Node**
+## **ACos Node**
 
-![](images/nodes/procedural/2DCellularGenNode.png)
+![](images/nodes/operators/ACosNode.png)
 
-Generate 2D cellcular noise graphics.
+acos(input) Returns the arccosine of the specified value.
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+## **Asin Node**
 
-|Property|Description|
-|----|-----------|
-|Noise Scale|The scaling of the noise.|
-|Aspect Ratio|The size ratio of the circle.|
+![](images/nodes/operators/ASinNode.png)
 
-## **3D Cellular Noise Node**
+asin(input) Returns the arcsine of the specified value.
 
-![](images/nodes/procedural/3DCellularGenNode.png)
+## **ATan Node**
 
-Generate 3D cellcular noise graphics.
+![](images/nodes/operators/ATanNode.png)
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+atan(input). Returns the arctangent of the specified value.
 
-|Property|Description|
-|----|-----------|
-|Noise Scale|The scaling of the noise.|
-|Time|The time for noise.|
-|Aspect Ratio|The size ratio of the circle.|
+## **Abs Node**
 
-## **2D Simlpex Noise Node**
+![](images/nodes/operators/AbsNode.png)
 
-![](images/nodes/procedural/2DSimplexNoiseGenNode.png)
+abs(input). Returns the absolute value of the specified value.
 
-Generate 2D simplex noise graphics.
+## **Add Node**
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+![](images/nodes/operators/AddNode.png)
 
-|Property|Description|
-|----|-----------|
-|Noise Scale|The scaling of the noise.|
-|Aspect Ratio|The size ratio of the circle.|
+output = A+B. Return value by adding A to B.
 
-## **3D Simplex Noise Node**
+## **Average Node**
 
-![](images/nodes/procedural/3DSimplexNoiseGenNode.png)
+![](images/nodes/operators/AverageNode.png)
 
-Generate 3D simplex noise graphics.
+return average value of input A and B.
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+## **Ceil Node**
 
-|Property|Description|
-|----|-----------|
-|Noise Scale|The scaling of the noise.|
-|Time|The time for noise.|
-|Aspect Ratio|The size ratio of the circle.|
+![](images/nodes/operators/CeilNode.png)
 
-## **2D Perlin Noise Node**
+ceil(input). Returns the smallest integer value that is greater than or equal to the specified value.
 
-![](images/nodes/procedural/2DPerlinGenNode.png)
+## **Clamp Node**
 
-Generate 2D perlin noise graphics.
+![](images/nodes/operators/ClampNode.png)
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+clamp(input,min,max). Clamps the specified value to the specified minimum and maximum range.
 
-|Property|Description|
-|----|-----------|
-|Noise Scale|The scaling of the noise.|
-|Aspect Ratio|The size ratio of the circle.|
+## **Cos Node**
 
-## **3D Perlin Noise Node**
+![](images/nodes/operators/CosNode.png)
 
-![](images/nodes/procedural/3DPerlinGenNode.png)
+cos(input). Returns the cosine of the specified value.
 
-Generate 3D perlin noise graphics.
+## **Ddx Node**
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+![](images/nodes/operators/DdxNode.png)
 
-|Property|Description|
-|----|-----------|
-|Noise Scale|The scaling of the noise.|
-|Time|The time for noise.|
-|Aspect Ratio|The size ratio of the circle.|
+ddx(input). Returns the partial derivative of the specified value with respect to the screen-space x-coordinate.
 
-## **Checker Node**
 
-![](images/nodes/procedural/CheckerGenNode.png)
+## **Ddy Node**
 
-Generate checker graphics.
+![](images/nodes/operators/DdyNode.png)
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+ddy(input). Returns the partial derivative of the specified value with respect to the screen-space y-coordinate.
 
-|Property|Description|
-|----|-----------|
-|Noise Scale|The scaling of the noise.|
-|Time|The time for noise.|
-|Aspect Ratio|The size ratio of the circle.|
+## **Distance Node**
 
-## **Circle Node**
+![](images/nodes/operators/DistanceNode.png)
 
-![](images/nodes/procedural/CircleGenNode.png)
+distance(A,B) — calculate the distance between two points.
 
-Generate circle graphics
+## **Divide Node**
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+![](images/nodes/operators/DivideNode.png)
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+output = A / B. Return value A divide by B.
 
-## **Explode Ray Node**
+## **Dot Node**
 
-![](images/nodes/procedural/ExplodeRayGenNode.png)
+![](images/nodes/operators/DotNode.png)
 
-Generate explode ray graphics
+dot(A,B) — calculate the dot product of two vectors
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+## **Exp2 Node**
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+![](images/nodes/operators/Exp2Node.png)
 
-## **Gradient Node**
+exp2(input) — return 2 raised to the power of the parameter
 
-![](images/nodes/procedural/GradientGenNode.png)
+## **Exp Node**
 
-Generate gradient graphics
+![](images/nodes/operators/ExpNode.png)
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+exp(input) — return the natural exponentiation of the parameter
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+## **Floor Node**
 
-## **Grid Node**
+![](images/nodes/operators/FloorNode.png)
 
-![](images/nodes/procedural/GridGenNode.png)
+floor(input) — find the nearest integer less than or equal to the parameter.
 
-Generate grid graphics
+## **Fmod Node**
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+![](images/nodes/operators/FmodNode.png)
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+fmod(A,B) — compute value of one parameter modulo another. 
 
-## **Lines Node**
+## **Frac Node**
 
-![](images/nodes/procedural/LinesGenNode.png)
+![](images/nodes/operators/FracNode.png)
 
-Generate lines graphics
+frac(input) - Returns the fractional (or decimal) part of input; which is greater than or equal to 0 and less than 1.
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+## **Fwidth Node**
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+![](images/nodes/operators/FwidthNode.png)
 
-## **Random Lines Node**
+fwidth(input) — return the sum of the absolute value of derivatives in x and y. Available only in the fragment shader, these functions return the sum of the absolute derivatives in x and y using local differencing for the input argument p. fwidth is equivalent to abs(dFdx(p)) + abs(dFdy(p)) .
 
-![](images/nodes/procedural/RandomLinesGenNode.png)
+## **Inverse Node**
 
-Generate random lines graphics
+![](images/nodes/operators/InverseNode.png)
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+inverse(input) — calculate the inverse of a matrix. inverse returns the inverse of the matrix m. The values in the returned matrix are undefined if m is singular or poorly-conditioned (nearly singular).
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+## **Length Node**
 
-## **Rectangle Node**
+![](images/nodes/operators/LengthNode.png)
 
-![](images/nodes/procedural/RectangleGenNode.png)
+length(input). Calculate the length of a vector.
 
-Generate rectangle graphics
+## **Lerp Node**
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+![](images/nodes/operators/LerpNode.png)
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+lerp(A,B,t) linearly interpolate between two values. lerp performs a linear interpolation between x and y using a to weight between them. The return value is computed as x*(1−a)+y*a.
 
-## **Ripple Node**
+## **Log Node**
 
-![](images/nodes/procedural/RippleGenNode.png)
+![](images/nodes/operators/LogNode.png)
 
-Generate ripple graphics
+log(input). Return Log value of input.
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+## **Log10 Node**
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+![](images/nodes/operators/Log10Node.png)
 
-## **Sector Node**
+log10(input). Return log10 value of input.
 
-![](images/nodes/procedural/SectorGenNode.png)
+## **Log2 Node**
 
-Generate sector graphics
+![](images/nodes/operators/Log2Node.png)
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+log2(input). Return log2 value of input.
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+## **Max Node**
 
-## **Sine Wave Node**
+![](images/nodes/operators/MaxNode.png)
 
-![](images/nodes/procedural/SineWaveGenNode.png)
+max(A,B). Return maximum value of A and B.
 
-Generate sine wave graphics
+## **Min Node**
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+![](images/nodes/operators/MinNode.png)
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+min(A,B). Return minimum value of A and B.
 
-## **Triangle Node**
+## **Mul Node**
 
-![](images/nodes/procedural/TriangleGenNode.png)
+![](images/nodes/operators/MulNode.png)
 
-Generate triangle graphics
+input = mul(A,B). Return A multiply by B.
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+## **Multiply Node**
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+![](images/nodes/operators/MultiplyNode.png)
 
-## **Wave Node**
+output = A * B. Return value A multiply by B.
 
-![](images/nodes/procedural/WaveGenNode.png)
+## **Normalise Node**
 
-Generate wave graphics
+![](images/nodes/operators/NormaliseNode.png)
 
-|Port|Description|
-|----|-----------|
-|RGBA ouput|The output color.|
-|RGBA input|The input color to tint the graphics.|
-|UV input|The uv input for drawing the graphics.|
+normalize(input) — calculates the unit vector in the same direction as the original vector. normalize returns a vector with the same direction as its parameter, v, but with length 1.
 
-|Property|Description|
-|----|-----------|
-|Circle Radius|The radius of the circle.|
-|Fade|The color fading of the edge.|
-|Circle Center|The center of the circle.|
-|Aspect Ratio|The size ratio of the circle.|
+## **One divide by Node**
+
+![](images/nodes/operators/OneDivideByNode.png)
+
+output = 1 / input. Return value of One divde by input. 
+
+## **One minus Node**
+
+![](images/nodes/operators/OneMinusNode.png)
+
+output = 1 - input. Return value of One minus input. 
+
+## **Radians Node**
+
+![](images/nodes/operators/RadiansNode.png)
+
+radians(input) — convert a quantity in degrees to radians.
+
+## **Round Node**
+
+![](images/nodes/operators/RoundNode.png)
+
+round(input) — find the nearest integer less than or equal to the parameter. round returns a value equal to the nearest integer to x. The fraction 0.5 will round in a direction chosen by the implementation, presumably the direction that is fastest. This includes the possibility that round(x) returns the same value as roundEven(x) for all values of x.
+
+## **Sign Node**
+
+![](images/nodes/operators/SignNode.png)
+
+sign(input) — extract the sign of the parameter. sign returns -1.0 if x is less than 0.0, 0.0 if x is equal to 0.0, and +1.0 if x is greater than 0.0.
+
+## **Sin Node**
+
+![](images/nodes/operators/SinNode.png)
+
+sin(input) — return the sine of the parameter
+
+## **Smoothstep Node**
+
+![](images/nodes/operators/SmoothstepNode.png)
+
+smoothstep(A,B,t) — perform Hermite interpolation between two values. smoothstep performs smooth Hermite interpolation between 0 and 1 when edge0 < x < edge1. This is useful in cases where a threshold function with a smooth transition is desired. 
+
+## **Sqrt Node**
+
+![](images/nodes/operators/SqrtNode.png)
+
+sqrt(input) — return the square root of the parameter
+
+## **Step Node**
+
+![](images/nodes/operators/StepNode.png)
+
+step(A,B) — generate a step function by comparing two values
+
+## **Subtract Node**
+
+![](images/nodes/operators/SubtractNode.png)
+
+output = A-B. Return A subtract by B.
+
+## **Trunc Node**
+
+![](images/nodes/operators/TruncNode.png)
+
+trunc(input) — find the nearest integer less than or equal to the parameter.
