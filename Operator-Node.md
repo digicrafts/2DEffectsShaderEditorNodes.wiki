@@ -1,18 +1,18 @@
 ## **ACos Node**
 
-![](images/nodes/operators/ACosNode.png)
+![](images/nodes/operators/AcosNode.png)
 
 acos(input) Returns the arccosine of the specified value.
 
 ## **Asin Node**
 
-![](images/nodes/operators/ASinNode.png)
+![](images/nodes/operators/AsinNode.png)
 
 asin(input) Returns the arcsine of the specified value.
 
 ## **ATan Node**
 
-![](images/nodes/operators/ATanNode.png)
+![](images/nodes/operators/AtanNode.png)
 
 atan(input). Returns the arctangent of the specified value.
 
@@ -115,7 +115,7 @@ frac(input) - Returns the fractional (or decimal) part of input; which is greate
 
 ## **Fwidth Node**
 
-![](images/nodes/operators/FwidthNode.png)
+![](images/nodes/operators/FwidthsNode.png)
 
 fwidth(input) — return the sum of the absolute value of derivatives in x and y. Available only in the fragment shader, these functions return the sum of the absolute derivatives in x and y using local differencing for the input argument p. fwidth is equivalent to abs(dFdx(p)) + abs(dFdy(p)) .
 
