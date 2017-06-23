@@ -115,7 +115,7 @@ frac(input) - Returns the fractional (or decimal) part of input; which is greate
 
 ## **Fwidth Node**
 
-![](images/nodes/operators/FwidthsNode.png)
+![](images/nodes/operators/FwidthNode.png)
 
 fwidth(input) — return the sum of the absolute value of derivatives in x and y. Available only in the fragment shader, these functions return the sum of the absolute derivatives in x and y using local differencing for the input argument p. fwidth is equivalent to abs(dFdx(p)) + abs(dFdy(p)) .
 
@@ -179,9 +179,9 @@ input = mul(A,B). Return A multiply by B.
 
 output = A * B. Return value A multiply by B.
 
-## **Normalise Node**
+## **Normalize Node**
 
-![](images/nodes/operators/NormaliseNode.png)
+![](images/nodes/operators/NormalizeNode.png)
 
 normalize(input) — calculates the unit vector in the same direction as the original vector. normalize returns a vector with the same direction as its parameter, v, but with length 1.
 
