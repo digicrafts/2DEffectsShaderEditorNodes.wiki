@@ -182,7 +182,7 @@ Create rotation effect.
 
 ![](images/nodes/distorteffect/ScaleNode.png)
 
-Create blur effect.
+Scale the uv.
 
 |Port|Description|
 |----|-----------|
@@ -201,7 +201,7 @@ Create blur effect.
 
 ![](images/nodes/distorteffect/ScrollingNode.png)
 
-Create blur effect.
+Scrolling the uv.
 
 |Port|Description|
 |----|-----------|

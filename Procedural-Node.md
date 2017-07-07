@@ -216,6 +216,28 @@ Generate lines graphics
 |Circle Center|The center of the circle.|
 |Aspect Ratio|The size ratio of the circle.|
 
+## **Radial Bar Node**
+
+![](images/nodes/procedural/WaveGenNode.png)
+
+Generate wave graphics
+
+|Port|Description|
+|----|-----------|
+|RGBA ouput|The output color.|
+|RGBA input|The input color to tint the graphics.|
+|UV input|The uv input for drawing the graphics.|
+
+|Property|Description|
+|----|-----------|
+|Outer Radius|The outer radius of the radial bar.|
+|Inner Radius|The inner radius of the radial bar.|
+|Start Angle|The start angle of the radial bar.|
+|Precent|The precentage of the radius bar.|
+|Center|The center of the radius bar.|
+|Rounded End|Enable the rounded end.|
+|Aspect Ratio|The size ratio of the radius bar.|
+
 ## **Random Lines Node**
 
 ![](images/nodes/procedural/RandomLinesGenNode.png)
